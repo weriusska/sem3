@@ -1,0 +1,17 @@
+﻿  test.cpp
+C:\Users\wermi\source\repos\Kolejka\test.cpp(18,5): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(26,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(34,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(58,5): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(63,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(68,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(97,5): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(102,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(107,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(124,5): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(127,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(130,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(148,5): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(151,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+C:\Users\wermi\source\repos\Kolejka\test.cpp(154,10): warning C4984: „if constexpr” jest rozszerzeniem języka C++17
+  Kolejka.vcxproj -> C:\Users\wermi\source\repos\Kolejka\x64\Debug\Kolejka.exe
